@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Spice Garden | Authentic Flavours</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#151313;color:#fff}
+header{padding:22px 7%;display:flex;justify-content:space-between;align-items:center;background:#100e0e}
+.logo{color:#e2b34f;font-size:25px;font-weight:bold}
+nav a{color:white;text-decoration:none;margin-left:18px;font-size:14px}
+.hero{min-height:540px;display:flex;align-items:center;padding:65px 8%;background:linear-gradient(90deg,#100d0df2,#100d0d70),url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1400') center/cover}
+.hero-content{max-width:600px}
+.tag{color:#e2b34f;letter-spacing:4px;font-size:13px}
+h1{font-size:clamp(42px,7vw,72px);margin:20px 0;color:white}
+h1 span{color:#e2b34f}
+p{line-height:1.8;color:#d2caca}
+.btn{display:inline-block;background:#a91e27;color:white;padding:15px 25px;text-decoration:none;border-radius:5px;margin-top:25px;font-weight:bold}
+section{padding:65px 8%;text-align:center}
+.heading{color:#e2b34f;font-size:32px;margin-bottom:15px}
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;margin-top:35px}
+.item{background:#211d1d;border:1px solid #423333;border-radius:10px;overflow:hidden;text-align:left}
+.item img{width:100%;height:190px;object-fit:cover}
+.item h3{padding:15px 15px 5px;color:#e2b34f}
+.item p{padding:0 15px 15px}
+.price{color:#fff;font-weight:bold}
+.about{background:#211b1b}
+footer{background:#100e0e;padding:30px;text-align:center}
+@media(max-width:600px){header{flex-direction:column;gap:15px}nav a{margin:0 7px}.hero{min-height:460px}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">SPICE GARDEN</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">Story</a>
+<a href="#menu">Menu</a>
+</nav>
+</header>
+
+<div class="hero" id="home">
+<div class="hero-content">
+<div class="tag">AUTHENTIC INDIAN CUISINE</div>
+<h1>A Taste of <span>Tradition</span></h1>
+<p>Discover the magic of authentic Indian flavours, freshly prepared with love and the finest ingredients.</p>
+<a class="btn" href="#menu">EXPLORE MENU</a>
+</div>
+</div>
+
+<section class="about" id="about">
+<h2 class="heading">Our Story</h2>
+<p>Welcome to Spice Garden! A fictional restaurant created to celebrate the rich flavours and traditions of Indian cuisine.</p>
+</section>
+
+<section id="menu">
+<h2 class="heading">Our Special Menu</h2>
+<p>Discover some of our favourite dishes.</p>
+<div class="menu">
+<div class="item">
+<img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=600" alt="Indian curry">
+<h3>Special Indian Curry</h3>
+<p>Rich and aromatic traditional curry.</p>
+<p class="price">₹249</p>
+</div>
+<div class="item">
+<img src="https://images.unsplash.com/photo-1563379091339-03246963d51a?w=600" alt="Biryani">
+<h3>Hyderabadi Biryani</h3>
+<p>Fragrant rice with authentic spices.</p>
+<p class="price">₹299</p>
+</div>
+<div class="item">
+<img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=600" alt="Paneer curry">
+<h3>Paneer Special</h3>
+<p>Delicious paneer in creamy gravy.</p>
+<p class="price">₹229</p>
+</div>
+</div>
+</section>
+
+<section class="about">
+<h2 class="heading">Taste the Difference</h2>
+<p>Fresh ingredients. Traditional recipes. Memorable flavours.</p>
+<a class="btn" href="https://wa.me/?text=Hello%20Spice%20Garden!%20I%20would%20like%20to%20know%20about%20your%20menu." target="_blank">ORDER NOW</a>
+<p style="font-size:12px;margin-top:12px">Demo ordering link – no real restaurant orders are placed.</p>
+</section>
+
+<footer>
+<p>© 2026 Spice Garden | Demo Website by Webboost Digitals</p>
+<p>Designed with creativity and passion.</p>
+</footer>
+</body>
+</html>
