@@ -98,5 +98,47 @@ ORDER NOW
 <p>© 2026 Spice Garden | Demo Website by Webboost Digitals</p>
 <p>Designed with creativity and passion.</p>
 </footer>
-</body>
+ <script>
+let cart = [];
+
+document.querySelectorAll(".item").forEach(item => {
+  let name = item.querySelector("h3")?.innerText || "Food Item";
+  let priceText = item.querySelector(".price")?.innerText || "0";
+  let price = Number(priceText.replace(/[^0-9.]/g, ""));
+
+  let btn = document.createElement("button");
+  btn.innerText = "ADD TO CART";
+  btn.className = "btn";
+  btn.onclick = () => {
+    cart.push({name, price});
+    renderCart();
+  };
+  item.appendChild(btn);
+});
+
+let cartBox = document.createElement("div");
+cartBox.innerHTML = "<h2>🛒 Your Cart</h2><div id='cartItems'></div><h3 id='total'>Total: ₹0</h3><button id='checkout' class='btn'>PLACE DEMO ORDER</button>";
+document.body.appendChild(cartBox);
+
+function renderCart() {
+  let total = 0;
+  document.getElementById("cartItems").innerHTML = cart.map(x => {
+    total += x.price;
+    return "<p>" + x.name + " - ₹" + x.price + "</p>";
+  }).join("");
+  document.getElementById("total").innerText = "Total: ₹" + total;
+}
+
+document.getElementById("checkout").onclick = () => {
+  if (cart.length === 0) {
+    alert("Please add food items first!");
+    return;
+  }
+  alert("Demo Order Confirmed! Thank you for choosing Spice Garden.");
+  cart = [];
+  renderCart();
+};
+  </script>
+
+</ body>
 </html>
